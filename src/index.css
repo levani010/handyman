@@ -1,0 +1,99 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Heebo', ui-sans-serif, system-ui, sans-serif;
+
+  --color-primary-50: #fff8ed;
+  --color-primary-100: #ffefd3;
+  --color-primary-200: #ffdba5;
+  --color-primary-300: #ffc06d;
+  --color-primary-400: #ff9a36;
+  --color-primary-500: #ff7a13;
+  --color-primary-600: #ef5f06;
+  --color-primary-700: #c64708;
+  --color-primary-800: #9d3910;
+  --color-primary-900: #7e3010;
+
+  --color-secondary-50: #ecfeff;
+  --color-secondary-100: #cffafe;
+  --color-secondary-200: #a5f3fc;
+  --color-secondary-300: #67e8f9;
+  --color-secondary-400: #22d3ee;
+  --color-secondary-500: #06b6d4;
+  --color-secondary-600: #0891b2;
+  --color-secondary-700: #0e7490;
+  --color-secondary-800: #155e75;
+  --color-secondary-900: #164e63;
+
+  --color-accent-50: #ecfdf5;
+  --color-accent-100: #d1fae5;
+  --color-accent-200: #a7f3d0;
+  --color-accent-300: #6ee7b7;
+  --color-accent-400: #34d399;
+  --color-accent-500: #10b981;
+  --color-accent-600: #059669;
+  --color-accent-700: #047857;
+  --color-accent-800: #065f46;
+  --color-accent-900: #064e3b;
+
+  --color-ink-50: #eef1f5;
+  --color-ink-100: #e1e5ea;
+  --color-ink-200: #c8cdd5;
+  --color-ink-300: #aeb4bd;
+  --color-ink-400: #3a4049;
+  --color-ink-500: #2a2f36;
+  --color-ink-600: #1f2329;
+  --color-ink-700: #161a1f;
+  --color-ink-800: #101317;
+  --color-ink-900: #0a0c0f;
+  --color-ink-950: #050709;
+}
+
+@font-face {
+  font-family: 'Heebo';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('https://fonts.gstatic.com/s/heebo/v36/NGS6v5_NC0k9P-G6dQ6pV8kcJyyFONTESi.woff2') format('woff2');
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-ink-900);
+  color: var(--color-ink-100);
+  font-weight: 500;
+  direction: rtl;
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.7s ease-out both;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.9s ease-out both;
+}
+
+@keyframes drip {
+  0% { transform: translateY(-4px) scale(1); opacity: 0.9; }
+  70% { opacity: 0.9; }
+  100% { transform: translateY(14px) scale(0.6); opacity: 0; }
+}
+
+.animate-drip {
+  animation: drip 2.4s ease-in infinite;
+}
